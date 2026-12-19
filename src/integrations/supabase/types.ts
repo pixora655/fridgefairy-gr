@@ -14,6 +14,34 @@ export type Database = {
   }
   public: {
     Tables: {
+      recipe_generation_quotas: {
+        Row: {
+          anonymous_id: string | null
+          created_at: string
+          generation_count: number
+          id: string
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          anonymous_id?: string | null
+          created_at?: string
+          generation_count?: number
+          id?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          anonymous_id?: string | null
+          created_at?: string
+          generation_count?: number
+          id?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
       recipe_photo_cache: {
         Row: {
           fetched_at: string
@@ -66,7 +94,15 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      consume_recipe_generation: {
+        Args: { p_anonymous_id?: string; p_user_id?: string }
+        Returns: {
+          allowed: boolean
+          reason: string
+          remaining: number
+          used: number
+        }[]
+      }
     }
     Enums: {
       [_ in never]: never

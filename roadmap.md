@@ -14,4 +14,11 @@
 - [x] Tests + build verification; mobile home and signed-out Plus routes checked.
 - [ ] Live photo → recipes: blocked by missing GEMINI_API_KEY in preview secure settings.
 - [ ] Signed-in Plus UI verification: blocked by no existing auth users/session; sign in or create an account in preview.
-- [ ] Blocked on user: enable built-in Stripe payments via the Lovable editor chat, then wire checkout, customer portal, and verified webhooks.
+
+# Plus production readiness
+- [ ] Restore the Netlify-compatible preview/build adapter without changing hosts.
+- [ ] Add atomic, server-enforced free recipe quotas for anonymous devices and accounts; Plus stays unlimited.
+- [ ] Add a server-gated personalized AI nutrition plan with conservative calorie estimates and minor safety handling.
+- [ ] Re-verify planner, shopping, preferences, entitlement expiry, routing, tests, and production build.
+- [ ] Run the available database security checks and document deployment limits.
+- [ ] Blocked on user: enable built-in Stripe payments via the Lovable editor chat, then wire checkout, customer portal, verified idempotent webhooks, and their tests. No Stripe configuration is currently present.

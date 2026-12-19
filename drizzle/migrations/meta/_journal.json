@@ -22,6 +22,13 @@
       "when": 1793930580881,
       "tag": "0002_create_subscriptions",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797691668177,
+      "tag": "0003_add_atomic_recipe_generation_quotas",
+      "breakpoints": true
     }
   ]
 }
